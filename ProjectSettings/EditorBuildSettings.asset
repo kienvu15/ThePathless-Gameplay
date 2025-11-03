@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/New Scene.unity
     guid: 914becf5a90b68a479012aeaf2b66827
   - enabled: 1
-    path: Assets/Scenes/MixAndJam.unity
+    path: Assets/Scenes/Game.unity
     guid: b4684680e53aa4b20ba7bc88a631a0b8
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
